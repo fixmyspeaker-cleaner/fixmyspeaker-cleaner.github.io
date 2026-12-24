@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fixmyspeaker-tools.github.io/fixmyspeaker/sitemap.xml
